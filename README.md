@@ -117,19 +117,19 @@ The project is organised into separate Python modules to keep the application ea
 ```text
 HabiTrack/
 │
-├── main.py
-├── habit.py
-├── database.py
-├── analytics.py
-├── fixtures.py
+├── tests/
+│   ├── test_analytics.py
+│   ├── test_database.py
+│   └── test_habit.py
 │
 ├── README.md
-├── requirements.txt
-│
-└── tests/
-    ├── test_habit.py
-    ├── test_database.py
-    └── test_analytics.py
+├── analytics.py
+├── database.py
+├── fixtures.py
+├── .gitignore
+├── habit.py
+├── main.py
+└── requirements.txt
 ```
 
 ### Main Modules
